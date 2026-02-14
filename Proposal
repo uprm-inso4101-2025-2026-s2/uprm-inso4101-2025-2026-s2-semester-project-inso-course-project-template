@@ -1,0 +1,149 @@
+University of Puerto Rico at Mayagüez
+Department of Computer Science and Engineering
+ICOM4009 | INSO4101 | Introduction to Software Engineering
+
+
+
+Project Proposal
+Minecraft Dependency Visualizer
+
+
+
+1. Informative
+1.1 Name, Place and Date
+    Name: Minecraft Dependency Visualizer
+    Place: University of Puerto Rico at Mayagüez
+    Date: February 2026
+
+1.2 Team Members
+1.2.1 Managers:
+    - John Doe
+1.2.2 Team Leaders:
+    - Team A:
+        - John Doe
+    - Team B:
+        - Jane Smith
+    - Team C:
+        - Alice Johnson
+
+1.2.3 Team Members:
+    - Team A:
+        - John Doe
+        - Mark Brown
+    - Team B:
+        - Jane Smith
+        - Emily Davis
+    - Team C:
+        - Alice Johnson
+        - Michael Wilson
+
+1.3 Current Situation
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+== 1.4. Needs and Ideas
+
+    We identify that many Minecraft mods rely on other mods, libraries, specific loaders, and specific Minecraft versions in order to function correctly. When dependencies are missing, incompatible, or incorrectly ordered, the game often fails to launch or crashes during runtime. 
+
+    There is a significant lack of accessibility in dependency documentation. Currently, users are forced to parse technical plain text, which is particularly exclusionary for younger audiences who make up a large portion of the Minecraft community. Furthermore, most mods do not display dependencies or incompatibilities clearly on their main mod pages. We want to change this experience for users to save them from the frustration that leads them to abandon the idea of using Minecraft mods because they do not understand the underlying technical issues.
+
+    There is, therefore, a need to develop a mod dependency visualization platform that represents mods as nodes and dependencies as directed connections. The platform will allow users to select a mod and view which mods depend on it and why it is required. The team will develop a comprehensive web-based platform designed to transform the way Minecraft players interact with mod configurations. The approach is to move away from text-heavy logs and provide a Dynamic Dependency Graph. This will make conflict detection visual and easy to manage for all users.
+
+1.5 Concepts
+    - Concept 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Concept 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Concept 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+1.6 Scope and Span
+    - Scope 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Scope 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Scope 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Span 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Span 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Span 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+1.7 Synopsis
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+
+1.8 Assumptions and Dependencies
+
+    - Assumption A: Reliable access to Minecraft mod metadata sources is available during development.
+    
+    Dependency: The project depends on these sources to design and test dependency parsing and resolution logic.
+
+    Risk: If metadata access is disrupted or formats change, development may be delayed while adapting the tool.
+
+    - Assumption B: The project’s requirements and scope will stay consistent during the development phase.
+
+    Dependency: Design choices and implementation plans depend on stable requirements to minimize the need for rework.
+
+    Risk: Major changes may affect the schedule and necessitate adjustments to key components.
+
+    - Assumption C: The necessary development tools, environments, and test data are accessible and correctly set up.
+
+    Dependency: The team depends on these resources to develop and test the dependency tool.
+
+    Risk: If these resources are unavailable or improperly configured, progress may be delayed and errors could be introduced.
+
+1.9 Implicit and Derived Goals
+    - Goal 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Goal 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Goal 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2. Descriptive
+
+2.1 Rough Sketch of the Domain
+    [Insert rough sketch of the domain here]
+
+2.2 Narrative
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+2.3 Requirements
+    - Requirement 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Requirement 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Requirement 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.4 Terminology
+    - Term 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Term 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Term 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.5 Domain Entities
+    - Entity 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Entity 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Entity 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.6 Domain Functions
+    - Function 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Function 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Function 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.7 Domain Events
+    - Event 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Event 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Event 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.8 Interface Requirements
+
+2.9 Machine Requirements
+
+2.10 Software Architecture Design
+
+3. Analytical
+
+3.1 Concept Formation
+
+3.2 Validation
+
+3.3 Verification
+
+
+
+
+
