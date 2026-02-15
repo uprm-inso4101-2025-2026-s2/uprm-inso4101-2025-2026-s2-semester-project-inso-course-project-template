@@ -1,0 +1,192 @@
+University of Puerto Rico at Mayagüez
+Department of Computer Science and Engineering
+ICOM4009 | INSO4101 | Introduction to Software Engineering
+
+
+
+Project Proposal
+Minecraft Dependency Visualizer
+
+
+
+1. Informative
+1.1 Name, Place and Date
+    Name: Minecraft Dependency Visualizer
+    Place: University of Puerto Rico at Mayagüez
+    Date: February 2026
+
+1.2 Team Members
+1.2.1 Managers:
+    - John Doe
+1.2.2 Team Leaders:
+    - Team A:
+        - John Doe
+    - Team B:
+        - Jane Smith
+    - Team C:
+        - Alice Johnson
+
+1.2.3 Team Members:
+    - Team A:
+        - John Doe
+        - Mark Brown
+    - Team B:
+        - Jane Smith
+        - Emily Davis
+    - Team C:
+        - Alice Johnson
+        - Michael Wilson
+
+1.3 Current Situation
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+== 1.4. Needs and Ideas
+
+    We identify that many Minecraft mods rely on other mods, libraries, specific loaders, and specific Minecraft versions in order to function correctly. When dependencies are missing, incompatible, or incorrectly ordered, the game often fails to launch or crashes during runtime. 
+
+    There is a significant lack of accessibility in dependency documentation. Currently, users are forced to parse technical plain text, which is particularly exclusionary for younger audiences who make up a large portion of the Minecraft community. Furthermore, most mods do not display dependencies or incompatibilities clearly on their main mod pages. We want to change this experience for users to save them from the frustration that leads them to abandon the idea of using Minecraft mods because they do not understand the underlying technical issues.
+
+    There is, therefore, a need to develop a mod dependency visualization platform that represents mods as nodes and dependencies as directed connections. The platform will allow users to select a mod and view which mods depend on it and why it is required. The team will develop a comprehensive web-based platform designed to transform the way Minecraft players interact with mod configurations. The approach is to move away from text-heavy logs and provide a Dynamic Dependency Graph. This will make conflict detection visual and easy to manage for all users.
+
+1.5 Concepts
+    - Concept 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Concept 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Concept 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+1.6 Scope and Span
+    - Scope 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Scope 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Scope 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Span 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Span 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Span 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+1.7 Synopsis
+Minecraft modding has become a common way for players to expand and personalize the game experience, but it also introduces a recurring challenge: many mods rely on other mods, libraries, specific loaders, and specific Minecraft versions in order to function correctly. When these dependencies are missing, incompatible, or incorrectly ordered, Minecraft may fail to launch or crash during runtime. This situation is often made worse by the lack of accessibility in dependency documentation, since users are frequently forced to interpret technical plain text and logs, and many mods do not clearly display their dependencies or incompatibilities on their main pages. As a result, many users become frustrated and abandon the idea of using mods because they cannot easily understand what is going wrong.
+
+To help diminish the effects of this problem, the team proposes the Minecraft Dependency Visualizer, a web-based platform intended to make dependency management more understandable and approachable. The platform will represent mods as nodes and dependencies as directed connections, forming a Dynamic Dependency Graph that users can explore. Users will be able to select a mod and view which mods depend on it, as well as why it is required within a configuration. In addition, the platform will support identifying and signaling conflicts through incompatibility information, helping users recognize when certain mods cannot coexist in the same mod configuration.
+
+At the core of the platform is the ability to analyze a user’s selected mod collection (modpack) and validate it through dependency resolution and conflict analysis. Dependencies will be classified into exactly one type—required, optional, or incompatible—and the platform will represent dependencies transitively, ensuring that dependencies of dependencies are also included. By shifting the experience away from text-heavy troubleshooting and toward a clear visual representation, the Minecraft Dependency Visualizer aims to reduce confusion, improve accessibility for all users, and make modpack setup and maintenance significantly easier.
+
+1.8 Assumptions and Dependencies
+
+    - Assumption A: Reliable access to Minecraft mod metadata sources is available during development.
+    
+    Dependency: The project depends on these sources to design and test dependency parsing and resolution logic.
+
+    Risk: If metadata access is disrupted or formats change, development may be delayed while adapting the tool.
+
+    - Assumption B: The project’s requirements and scope will stay consistent during the development phase.
+
+    Dependency: Design choices and implementation plans depend on stable requirements to minimize the need for rework.
+
+    Risk: Major changes may affect the schedule and necessitate adjustments to key components.
+
+    - Assumption C: The necessary development tools, environments, and test data are accessible and correctly set up.
+
+    Dependency: The team depends on these resources to develop and test the dependency tool.
+
+    Risk: If these resources are unavailable or improperly configured, progress may be delayed and errors could be introduced.
+
+1.9 Implicit and Derived Goals
+    - Goal 1: Simplify and automate the management of Minecraft mods and libraries to ensure all dependencies are correctly installed and compatible, reducing errors and manual configuration for users.
+
+    - Goal 2: Provide a reliable system for detecting version conflicts and missing dependencies, enabling mod developers and players to maintain stable modpacks without technical troubleshooting.
+
+    - Goal 3: Offer optional features such as dependency visualization and compatibility suggestions to enhance user experience and improve modpack maintenance efficiency.
+
+2. Descriptive
+
+2.1 Rough Sketch of the Domain
+    [Insert rough sketch of the domain here]
+
+2.2 Narrative
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+2.3 Requirements
+    - Requirement 1: Fetching dependencies of mods, this could be created with fabric API for maximum efficency and modularity.
+    - Requirement 2: Fetch the "breaks" in the mods for comparing with dependencies in the modpack and indicate if some mods are incompatible, coul use fabric API too.
+    - Requirement 3: Open the mod packs and read the content for the fetch functions. Needs to read each mod individually to check for the "breaks".
+    - Requirement 4: Pass the data to the other layers of the project to be used on the graph and display.
+    - Requirement 5: Storing the dependencies needed and the mods passed by the user.
+    - Requirement 6: Merge the dependencies and "breaks" for comparate and identify the incompatibilities.
+    - Requirement 7: The platform must associate each dependency with exactly one dependency type: required, optional, or incompatible.
+    - Requirement 8: The platform must represent dependencies transitively, such that dependencies of dependencies are included.
+
+2.4 Terminology
+    - Term 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Term 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Term 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.5 Domain Entities
+    - Mod:
+        Represents a Minecraft modification that extends or alters the base game functionality.
+        A Mod contains metadata such as its name, version, supported Minecraft version, and declared dependencies.
+        Each Mod may depend on other Mods and may also declare incompatibilities.
+        It is the central entity of the system and serves as a node within the dependency graph.
+        
+    - Dependency:
+        Represents a directed relationship in which one Mod requires another Mod in order to function correctly.
+        A Dependency specifies the required Mod and any version constraints associated with that requirement.
+        It is responsible for defining mandatory relationships between Mods and enabling validation of mod configurations.
+
+    - Incompatibility:
+        Represents a conflict relationship between two Mods where they cannot coexist in the same mod configuration.
+        An Incompatibility defines which Mods are incompatible and may include version-based conditions.
+        It is responsible for identifying and signaling potential runtime conflicts within a mod set.
+
+    - Modpack:
+        Represents a collection of Mods selected by a user to be used together.
+        A Modpack aggregates multiple Mods and serves as the context for dependency resolution and conflict analysis.
+        It is responsible for grouping Mods and enabling validation of their combined compatibility.
+
+    - Dependency Graph:
+        Represents the structured visualization of Mods as nodes and Dependencies as directed connections.
+        The Dependency Graph models the relationships between Mods and provides a conceptual view of dependency chains.
+        It is responsible for enabling analysis of required Mods, reverse dependencies, and structural relationships.
+
+    - User:
+        Represents an individual interacting with the platform to analyze Mods and Modpacks.
+        A User can upload or select a Modpack, inspect Dependencies, and view detected Incompatibilities.
+        The User initiates analysis processes but does not directly modify domain relationships.
+        
+2.6 Domain Functions
+    - Function 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Function 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Function 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.7 Domain Events
+    - Event 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    - Event 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    - Event 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+2.8 Interface Requirements
+
+2.9 Machine Requirements
+
+2.10 Software Architecture Design
+
+3. Analytical
+
+3.1 Concept Formation
+    The Team A domain sketch illustrates the operation of the Mod Dependency Analyzer tool.
+    - Based on these observations :
+        - Mod : an artifact software uploaded by the user.
+        - Dependecy : relationship that indicates that one mod requiere another.
+        - DTO : abstraction used to carry mod and dependecy.
+        - Dependency Graph — structured network formed by interconnected dependency relationships.
+    - Grouping decisions: libraries needed and mods needed for a mod to work are grouped as Dependency because both are prerequisites.
+    - Conflicts : dependecy referes to both libraries and mods, graph refres to a data structure and not a visual representation.
+
+3.2 Validation
+
+3.3 Verification
+
+
+
+
+
