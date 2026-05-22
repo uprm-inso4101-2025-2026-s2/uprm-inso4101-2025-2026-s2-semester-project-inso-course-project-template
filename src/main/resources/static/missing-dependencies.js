@@ -121,3 +121,22 @@ async function getMissingDependencies() {
 
     return response.json();
 }
+
+
+const searchInput = document.getElementById("dependency-search");
+
+searchInput.addEventListener("input", () => {
+    const searchValue = searchInput.value.toLowerCase();
+
+    const dependencyCards = document.querySelectorAll(".dependency-item");
+
+    dependencyCards.forEach(card => {
+        const dependencyName = card.innerText.toLowerCase();
+
+        if (dependencyName.includes(searchValue)) {
+            card.style.display = "flex";
+        } else {
+            card.style.display = "none";
+        }
+    });
+});
